@@ -30,7 +30,9 @@ _FYI, use kustomize++ because of inline value override._
 * It is possible to check and debug in real-time the deployment status through `Argo UI`, 
 * Declarative Helm Release Object
 
-
 ### Cons 
-* Kustomize++ is a PoC project of Airship. Inline value transformer feature seems to be possible to implements as a  kustomize plugin. 
+* Kustomize++ is a PoC project of Airship. We found out it was difficult to sync with Kustomize upstream code. 
+
+### Next step 
+* Inline value transformer feature seems to be possible to implements as a  kustomize plugin. 
 

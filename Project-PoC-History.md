@@ -4,6 +4,7 @@
 * To enhance armada manifest yaml management, we have introduced `global & site yaml structure`. However, managing a single big manifest has still been a pain. 
 ![AS-IS Armada Manifest Management](https://github.com/openinfradev/decapod-flow/blob/master/docs/assets/Manifest_Generation_Latest.png)
 * All armada manifests have a little differences like IP, secret and so on. It's a big pain point when you write a new manifest because _you don't know which one is suitable for your site_. 
+* We need Helm v3 Support, and prefer more generic / kubernetes community friendly toolsets. 
 
 ## Kustomize++, Helm Operator, Argo Workflow PoC 
 ### Goal

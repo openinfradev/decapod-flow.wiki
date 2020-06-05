@@ -35,4 +35,5 @@ _FYI, use kustomize++ because of inline value override._
 
 ### Next step 
 * Inline value transformer feature seems to be possible to implements as a  kustomize plugin. 
+* So, we decided to develop "kustomize-helm-transformer" as a Kustomize plugin.
 
